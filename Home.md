@@ -11,4 +11,8 @@ Solve the puzzle, and go ahead in front of the Regi statue.
 ![PG Location](https://i.imgur.com/CncfsZM.jpg)
 Save the game.
 
-## Run the bot.
+## Bot set up
+Go in the Hub tab and selecet "Regis" under the Encouter Bots.
+Scroll to Stop Conditions and set them according to what you're looking for.
+Go back to the Bots tab, add your IP and select EncounterBot.
+Run it.
