@@ -12,7 +12,7 @@ Solve the puzzle, and go ahead in front of the Regi statue.
 Save the game.
 
 ## Bot set up
-Download the Sysbot: https://github.com/Manu098vm/SysBot.NET/releases
+First, download the Sysbot(https://github.com/Manu098vm/SysBot.NET/releases).
 Go in the Hub tab and selecet "Regis" under the Encouter Bots.
 Scroll to Stop Conditions and set them according to what you're looking for.
 Go back to the Bots tab, add your IP and select EncounterBot.
