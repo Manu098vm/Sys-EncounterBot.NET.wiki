@@ -1,1 +1,21 @@
-TBD
+# Quick Guide for Terrakion, Cobalion, Virizion Hunting
+
+## Save in the right location.
+You can choose any Pokémon from the above. 
+
+First, find him. Take note of his location.
+![Pokémon Location](https://i.imgur.com/JeQeW54.jpg)
+Take one step forward in order to start the encounter. 
+
+Beat him or run away, your choice.
+
+Take two further steps forward, in order to position yourself exactly where the pokemon resided.
+![PG Location](https://i.imgur.com/Gwn7htD.jpg)
+
+## Bot set up
+First, download the Sysbot: https://github.com/Manu098vm/SysBot.NET/releases.
+
+Go in the Hub tab and selecet "SwordJustice" under the Encouter Bots.
+Scroll to Stop Conditions and set them according to what you're looking for.
+Go back to the Bots tab, add your IP and select EncounterBot.
+Run it.
