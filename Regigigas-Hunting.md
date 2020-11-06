@@ -1,4 +1,4 @@
-# Quick Guide for Regi Hunting
+# Quick Guide for Regigigas Hunting
 
 ## Save in the right location.
 Be sure to have all the 5 regis in your team.
