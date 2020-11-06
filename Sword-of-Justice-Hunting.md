@@ -11,6 +11,7 @@ Beat him or run away, your choice.
 
 Take two further steps forward, in order to position yourself exactly where the pokemon resided.
 ![PG Location](https://i.imgur.com/Gwn7htD.jpg)
+Save the game.
 
 ## Bot set up
 First, download the Sysbot: https://github.com/Manu098vm/SysBot.NET/releases.
