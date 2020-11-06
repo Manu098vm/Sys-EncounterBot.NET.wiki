@@ -16,6 +16,8 @@ Take two further steps forward, in order to position yourself exactly where the 
 First, download the Sysbot: https://github.com/Manu098vm/SysBot.NET/releases.
 
 Go in the Hub tab and selecet "SwordJustice" under the Encouter Bots.
+
 Scroll to Stop Conditions and set them according to what you're looking for.
+
 Go back to the Bots tab, add your IP and select EncounterBot.
 Run it.
