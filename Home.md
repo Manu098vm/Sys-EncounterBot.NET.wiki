@@ -10,3 +10,8 @@ Download it from here and extract it into the SD card: https://github.com/spacem
 
 ## Set your position and the bot
 Click the Pokémon(s) you want to hunt in the right panel for detailed instructions. 
+
+## Extra
+You already caught the Pokémon you're interested in and now you want to rehunt them?
+
+You can reset the flags, read here: https://projectpokemon.org/home/forums/topic/58060-enablingdisabling-event-flags-in-sword-shield/
