@@ -1,4 +1,5 @@
 # Quick Guide
+It does not run on OFW Switch, [Atmosphére](https://github.com/Atmosphere-NX/Atmosphere/releases) is needed!
 
 ## Install sys-botbase
 Sys-botbase is required in order to communicate between PC and the console. 
