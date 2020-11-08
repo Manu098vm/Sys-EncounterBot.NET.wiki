@@ -11,6 +11,8 @@ First, download the Sysbot: https://github.com/Manu098vm/SysBot.NET/releases.
 
 Go in the Hub tab and selecet "Regis" under the Encouter Bots.
 
+Scroll to ConsoleLanguage and set it to your language.
+
 Scroll to Stop Conditions and set them according to what you're looking for.
 
 Go back to the Bots tab, add your IP and select EncounterBot.
