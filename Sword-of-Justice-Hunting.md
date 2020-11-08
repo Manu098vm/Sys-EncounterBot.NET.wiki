@@ -11,6 +11,9 @@ Beat him or run away, your choice.
 
 Take two further steps forward, in order to position yourself exactly where the pokemon resided.
 ![PG Location](https://i.imgur.com/Gwn7htD.jpg)
+
+Enter the X menu and make sure to set POKEMON CAMP as the first option
+![CampOption](https://i.imgur.com/YQC7ADI.jpg)
 Save the game.
 
 ## Bot set up
