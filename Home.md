@@ -10,7 +10,7 @@ Download it from here and extract it into the SD card: https://github.com/olliz0
 ldn mitm sysmodule is required in order to allow the bot to close and restart the game without losing connection.
 Download it from here and extract it into the SD card: https://github.com/spacemeowx2/ldn_mitm/releases
 
-## Set your position and the bot
+## Set your position and run the Sysbot
 Click the Pokémon(s) you want to hunt in the right panel for detailed instructions. 
 
 ## Extra
