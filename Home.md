@@ -1,3 +1,5 @@
+Modified sysbot client that allows to Hunt IVs/Marks/Shinies for the new Crown Tundra encounters. Red the Wiki for instructions on the hunts. Thanks to ALM team and Kaphotics for the base program.
+
 # Quick Guide
 It does not run on OFW Switch, [Atmosphére](https://github.com/Atmosphere-NX/Atmosphere/releases) is needed!
 Note that to run these bots your Switch must be connected to internet while running CFW.
