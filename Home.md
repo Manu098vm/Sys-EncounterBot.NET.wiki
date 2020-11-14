@@ -1,4 +1,5 @@
-Modified sysbot that allows to Hunt IVs/Marks/Shinies for the new Crown Tundra encounters. Thanks to ALM team and Kaphotics for the base program.
+Modified sysbot that allows to Hunt IVs/Marks/Shinies for the new Crown Tundra encounters. Thanks to ALM team and Kaphotics for the base program. 
+For detailed usage instructions and troubleshooting, please check their official wiki: https://github.com/kwsch/SysBot.NET/wiki
 
 # Quick Guide
 It does not run on OFW Switch, [Atmosphére](https://github.com/Atmosphere-NX/Atmosphere/releases) is needed!
