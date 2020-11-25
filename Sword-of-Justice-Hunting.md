@@ -5,6 +5,9 @@ You can choose any Pokémon from the above.
 
 First, find him. Take note of his location.
 ![Pokémon Location](https://i.imgur.com/JeQeW54.jpg)
+
+As first Pokémon in your team I recommend a level 100 one, to make sure you can run away safely from the opponent.
+
 Take one step forward in order to start the encounter. 
 
 Beat him or run away, your choice.
