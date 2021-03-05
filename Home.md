@@ -16,7 +16,7 @@ Download the latest release from here and extract it into the SD card: https://g
 Check the wiki page for the Pokémon you want to hunt for detailed instructions.
 
 ## Troubleshooting
-Check the [original wiki page](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting) for commont troubleshooting. If you steel need help, feel free to join [my Discord server](https://discord.gg/WFbcUd6U8d).
+Check the [original wiki page](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting) for commont troubleshooting. If you steel need help, feel free to join [my Discord server](https://discord.gg/WFbcUd6U8d). As this project is not mainted by the original SysBot.NET devs, don't hassle them.
 
 ## Extra
-If you already caught the Pokémon you're interested in and now you want to rehunt it, you can reset the flags, read here: https://projectpokemon.org/home/forums/topic/58060-enablingdisabling-event-flags-in-sword-shield/
+If you already caught the Pokémon you're interested in and now you want to rehunt it, you can reset the flags, read this page: https://projectpokemon.org/home/forums/topic/58060-enablingdisabling-event-flags-in-sword-shield/
