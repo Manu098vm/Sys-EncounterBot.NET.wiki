@@ -18,7 +18,9 @@ Save the game.
 ## Bot set up
 First, download the Sysbot: https://github.com/Manu098vm/SysBot.NET/releases.
 
-Go in the Hub tab, scroll to StopConditions and set them according to the Lair Boss you want to hunt. (Example shown below)
+Go in the Hub tab, scroll to ConsoleLanguage and set it to your system language.
+
+Scroll to StopConditions and set them according to the Lair Boss you want to hunt. (Example shown below)
 ![settings](https://i.imgur.com/mqT5Isj.png)
 
 Please note that Lair Pokémons cannot have Marks nor they can be found Square Shiny.
