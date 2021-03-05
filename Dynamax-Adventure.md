@@ -8,7 +8,7 @@ The Bot will automatically keep all the Shiny encountered through all the Advent
 
 ## Game Set Up.
 
-The bot will always use the first ball in the bag to catch the mons. It's up to the user to provide himself with a good amount of the wanted ball and to place them in the first position in the bag.
+The bot will always use the first ball in the bag to catch the mons. It's up to the user to provide himself a good amount of the wanted ball and to place them in the first position in the bag.
 
 Go ahead in front of the Lair Lady.
 ![PG Location](https://i.imgur.com/oSbjnlq.jpg)
