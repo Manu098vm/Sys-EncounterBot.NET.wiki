@@ -15,7 +15,7 @@ Save the game.
 ## Bot set up
 First, download the Sysbot: https://github.com/Manu098vm/SysBot.NET/releases.
 
-Go in the Hub tab and selecet the Pokémon you want to revive under the Fossil settings.
+Go in the Hub tab and select the Pokémon you want to revive under the Fossil settings.
 
 Scroll to ConsoleLanguage and set it to your language.
 ![Settings1](https://i.imgur.com/GleyS51.png)
