@@ -1,8 +1,10 @@
-# Quick Guide for Max Lair Bosses Hunting
+# Quick Guide for Max Lair Boss Hunting
 `This bot uses the Always Instant-KO cheat in order to have a better chance of beating all the opponents during the adventure. `
 `No cheats are used to generate the Pokémons nor to force specific stats or seeds, the encounters and the Pokémon rewarded are generated naturally within the game.`
 `It's up to the user decide whether this is enough in their eyes or not.`
 The Always Instant-KO cheat is taken from this [GBATemp thread](https://gbatemp.net/threads/pokemon-sword-shield-v1-3-1-cfw-emu-cheat-codes.579372/). Thanks to all the researchers involved.
+
+The Bot will automatically keep all the Shiny encountered through all the Adventure, and it will stop only once it will find the Stop Conditions set by the user. The bot will also do an auto video-record for all the Shiny encounters.
 
 ## Save in the right location.
 
