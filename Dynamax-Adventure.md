@@ -4,7 +4,7 @@
 `It's up to the user decide whether this is enough in their eyes or not.`
 The Always Instant-KO cheat is taken from this [GBATemp thread](https://gbatemp.net/threads/pokemon-sword-shield-v1-3-1-cfw-emu-cheat-codes.579372/). Thanks to all the researchers involved.
 
-The Bot will automatically keep all the Shiny encountered through all the Adventure, and it will stop only once it will find the Stop Conditions set by the user. The bot will also do an auto video-record for all the Shiny encounters.
+The Bot will automatically keep all the Shiny Pokémon encountered through Adventures, and it will stop only once it will find the Stop Conditions set by the user. The bot will also do an auto video-record for all the Shiny encounters.
 
 ## Game Set Up.
 
