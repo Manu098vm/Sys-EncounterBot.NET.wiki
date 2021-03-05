@@ -3,8 +3,6 @@
 ## Save in the right location.
 You can choose any Regi besides Regigigas.
 
-Go to the game settings, set `Send to Boxes` to manual.
-
 Solve the puzzle, and go ahead in front of the Regi statue.
 ![PG Location](https://i.imgur.com/CncfsZM.jpg)
 
