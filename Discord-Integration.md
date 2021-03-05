@@ -25,6 +25,7 @@ Configure the bot's settings on your server. If you only want it in a few specif
 ## Basic Settings
 * CommandPrefix: Used before all commands. Default is /.
 * BotGameStatus: Displays the status of the bot as the game it is playing.
+* UserTag: User with this ID will receive a ping if an Encounter Bot will match a Stop Condition.
 * HelloResponse: Customized response for /hi.
 * RoleSudo: Gives a role admin powers over the bot and bypasses all command restrictions. Should not be given out lightly as sudo users can cause damage by changing your bot configurations.
 * GlobalSudoList / AllowGlobalSudo: List of user IDs that have admin powers over the bot in all servers, all channels, everywhere. Turn on the second setting to enable this.
