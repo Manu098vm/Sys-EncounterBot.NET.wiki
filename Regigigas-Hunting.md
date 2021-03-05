@@ -2,6 +2,7 @@
 
 ## Save in the right location.
 Be sure to have all the 5 regis in your team.
+
 Go straight to the Regigigas den and save in front of it.
 ![PG Location](https://i.imgur.com/CvHnkIW.jpeg)
 
