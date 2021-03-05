@@ -19,6 +19,6 @@ Scroll to ConsoleLanguage and set it to your language.
 
 Scroll to StopConditions and set them according to what you're looking for.
 
-Go back to the Bots tab, add your IP and select GoftBot.
+Go back to the Bots tab, add your IP and select GiftBot.
 
 Run it.
