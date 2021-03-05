@@ -6,7 +6,7 @@ First, find his island and cook the Curry with Virizion, Cobalion and Terrakion 
 
 Check that Keldeo can spawn at the center of the island. 
 
-Force the Keldeo despawn by flying away into another place.
+Force Keldeo to despawn by flying away into another place.
 
 Return to the Keldeo Island, and place your pg in the northern side before the tree.
 
