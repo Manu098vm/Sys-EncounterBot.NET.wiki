@@ -12,7 +12,7 @@ Save the game.
 ## Bot set up
 First, download the Sysbot: https://github.com/Manu098vm/SysBot.NET/releases.
 
-Go in the Hub tab, go to the GiftSettings and set wheter the Pokémon you're looking for is a legendary.
+Go in the Hub tab, go to the GiftSettings and set wheter the Pokémon you're looking for is a legendary. (This setting is only needed to dump the Pokémon file in a specific folder)
 
 Scroll to ConsoleLanguage and set it to your language.
 ![Settings1](https://i.imgur.com/qvUZtdZ.png)
