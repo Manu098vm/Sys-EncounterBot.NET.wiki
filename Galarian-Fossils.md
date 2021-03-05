@@ -1,5 +1,5 @@
 # Quick Guide for Fossils Hunting
-Thanks (Lusamine?) for the revival routine.
+Thanks to the main SysBot.NET devs and contributors for the revival routine.
 
 ## Save in the right location.
 
