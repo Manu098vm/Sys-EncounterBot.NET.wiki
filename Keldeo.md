@@ -33,3 +33,5 @@ Please note that Keldeo is Shiny Locked, but it can be hunted for IVs, Nature an
 Go back to the Bots tab, add your IP and select EncounterBot.
 
 Run it.
+
+If you'll find always the same Keldeo (same IVs, Nature etc), force it to despawn by flying in another place.
