@@ -10,7 +10,7 @@ Force Keldeo to despawn by flying away into another place.
 
 Return to the Keldeo Island, and place your pg in the northern side before the tree.
 
-You need to find a spot where Keldeo doesn't spawn yet, but if your pg takse a few steps forward, Keldeo spawns. 
+You need to find a spot where Keldeo doesn't spawn yet, while if your pg takse a few steps forward, Keldeo spawns. 
 
 As for example, you can position your PG in that location: 
 
