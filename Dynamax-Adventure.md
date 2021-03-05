@@ -1,0 +1,23 @@
+# Quick Guide for Max Lair Bosses Hunting
+`This bot uses the Always Instant-KO cheat in order to have a better chance of beating all the opponents during the adventure. `
+`No cheats are used to generate the Pokémons nor to force specific stats or seeds, the encounters and the Pokémon rewarded are generated naturally within the game.`
+`It's up to the user decide whether this is enough in their eyes or not.`
+
+The Always Instant-KO cheat is taken from this [GBATemp thread](https://gbatemp.net/threads/pokemon-sword-shield-v1-3-1-cfw-emu-cheat-codes.579372/). Thanks to all the researchers involved.
+
+## Save in the right location.
+
+Go ahead in front of the Lair Lady.
+![PG Location](https://i.imgur.com/oSbjnlq.jpg)
+
+Save the game.
+
+## Bot set up
+First, download the Sysbot: https://github.com/Manu098vm/SysBot.NET/releases.
+
+Go in the Hub tab, scroll to StopConditions and set them according to the Lair Boss you want to hunt.(Example shown below)
+![settings](https://i.imgur.com/mqT5Isj.png)
+
+Go back to the Bots tab, add your IP and select DynamaxAdventure.
+
+Run it.
