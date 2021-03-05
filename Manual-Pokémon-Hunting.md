@@ -12,7 +12,7 @@ Go in the Hub tab, go to the LiveStats Settings and set wheter the Pokémon you'
 (This setting is only needed to dump the Pokémon file in a specific folder)
 
 Scroll to ConsoleLanguage and set it to your language.
-![Settings1](https://i.imgur.com/qvUZtdZ.png)
+![Settings1](https://i.imgur.com/t7hnfT2.png)
 
 Scroll to StopConditions and set them according to what you're looking for.
 
