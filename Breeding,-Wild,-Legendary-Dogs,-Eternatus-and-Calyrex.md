@@ -1,6 +1,6 @@
 All the credits for these bots go to (Lusamine?).
 
-This page will redirect you to the official SysBot.NET wiki as the bots have not been changed at all.
+This page will redirect you to the official SysBot.NET wiki as the following bots have not been changed at all.
 
 [Egg Finder Guide](https://github.com/kwsch/SysBot.NET/wiki/Egg-Finder)
 
