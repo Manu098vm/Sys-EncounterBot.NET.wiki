@@ -1,5 +1,4 @@
-Modified sysbot that allows to Hunt IVs/Marks/Shinies for the new Crown Tundra encounters. Thanks to ALM team and Kaphotics for the base program. 
-For detailed usage instructions and troubleshooting, please check their official wiki: https://github.com/kwsch/SysBot.NET/wiki
+Modified sysbot that allows to Hunt IVs/Marks/Shinies for the Sword/Shield/DLC encounters. Thanks to the ALM team and Kaphotics for the [https://github.com/kwsch/SysBot.NET](base program).
 
 # Quick Guide
 It does not run on OFW Switch, [Atmosphére](https://github.com/Atmosphere-NX/Atmosphere/releases) is needed!
@@ -7,16 +6,17 @@ Note that to run these bots your Switch must be connected to internet while runn
 
 ## Install sys-botbase
 Sys-botbase is required in order to communicate between PC and the console. 
-Download it from here and extract it into the SD card: https://github.com/olliz0r/sys-botbase/releases
+Download the latest release from here and extract it into the SD card: https://github.com/olliz0r/sys-botbase/releases
 
 ## Install ldn mitm
 ldn mitm sysmodule is required in order to allow the bot to close and restart the game without losing connection.
-Download it from here and extract it into the SD card: https://github.com/spacemeowx2/ldn_mitm/releases
+Download the latest release from here and extract it into the SD card: https://github.com/spacemeowx2/ldn_mitm/releases
 
-## Set your position and run the Sysbot
-Click the Pokémon(s) you want to hunt in the right panel for detailed instructions. 
+## Set your position and run the Bot
+Check the wiki page for the Pokémon you want to hunt for detailed instructions.
+
+## Troubleshooting
+Check the approriate wiki page for commont troubleshooting. If you steel need help, feel free to join [https://discord.gg/WFbcUd6U8d](my Discord server.)
 
 ## Extra
-You already caught the Pokémon you're interested in and now you want to rehunt them?
-
-You can reset the flags, read here: https://projectpokemon.org/home/forums/topic/58060-enablingdisabling-event-flags-in-sword-shield/
+If you already caught the Pokémon you're interested in and now you want to rehunt it, you can reset the flags, read here: https://projectpokemon.org/home/forums/topic/58060-enablingdisabling-event-flags-in-sword-shield/
