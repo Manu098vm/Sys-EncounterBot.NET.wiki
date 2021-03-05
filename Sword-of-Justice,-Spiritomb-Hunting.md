@@ -26,7 +26,10 @@ Go in the Hub tab and selecet "SwordJustice" or "Spiritomb" under the Encouter B
 
 Scroll to ConsoleLanguage and set it to your language.
 
+![settings2](https://i.imgur.com/uEHOZJt.png)
+
 Scroll to Stop Conditions and set them according to what you're looking for.
 
 Go back to the Bots tab, add your IP and select EncounterBot.
+
 Run it.
