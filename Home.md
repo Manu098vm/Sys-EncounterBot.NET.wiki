@@ -16,7 +16,7 @@ Download the latest release from here and extract it into the SD card: https://g
 Check the wiki page for the Pokémon you want to hunt for detailed instructions.
 
 ## Troubleshooting
-Check the approriate wiki page for commont troubleshooting. If you steel need help, feel free to join [https://discord.gg/WFbcUd6U8d](my Discord server.)
+Check the approriate wiki page for commont troubleshooting. If you steel need help, feel free to join [my Discord server](https://discord.gg/WFbcUd6U8d).
 
 ## Extra
 If you already caught the Pokémon you're interested in and now you want to rehunt it, you can reset the flags, read here: https://projectpokemon.org/home/forums/topic/58060-enablingdisabling-event-flags-in-sword-shield/
