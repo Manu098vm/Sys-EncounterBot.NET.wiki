@@ -16,7 +16,7 @@ First, download the Sysbot: https://github.com/Manu098vm/SysBot.NET/releases.
 Go in the Hub tab and selecet "Regis" under the Encouter Bots.
 
 Scroll to ConsoleLanguage and set it to your language.
-![Settings1](https://imgur.com/a/6pefhQw)
+![Settings1](https://i.imgur.com/Zt2fALJ.png)
 
 Scroll to StopConditions and set them according to what you're looking for.
 
