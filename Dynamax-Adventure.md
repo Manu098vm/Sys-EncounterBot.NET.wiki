@@ -6,7 +6,9 @@ The Always Instant-KO cheat is taken from this [GBATemp thread](https://gbatemp.
 
 The Bot will automatically keep all the Shiny encountered through all the Adventure, and it will stop only once it will find the Stop Conditions set by the user. The bot will also do an auto video-record for all the Shiny encounters.
 
-## Save in the right location.
+## Game Set Up.
+
+The bot will always use the first ball in the bag to catch the mons. It's up to the user to provide himself with a good amount of the wanted ball and to place them in the first position in the bag.
 
 Go ahead in front of the Lair Lady.
 ![PG Location](https://i.imgur.com/oSbjnlq.jpg)
