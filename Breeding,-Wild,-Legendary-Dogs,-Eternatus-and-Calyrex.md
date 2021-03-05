@@ -1,4 +1,4 @@
-All the credits for these bots go to (Lusamine?).
+All the credits for these bots go to the main SysBot.NET devs and contributors.
 
 This page will redirect you to the official SysBot.NET wiki as the following bots have not been changed at all.
 
