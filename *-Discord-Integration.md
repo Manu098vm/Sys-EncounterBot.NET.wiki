@@ -31,5 +31,5 @@ Configure the bot's settings on your server. If you only want it in a few specif
 * GlobalSudoList / AllowGlobalSudo: List of user IDs that have admin powers over the bot in all servers, all channels, everywhere. Turn on the second setting to enable this.
 * LoggingChannels: List of comma-separated channels where the bot posts its logs.
 
-_Refer to the specific bot page or **$help** commands for more details._
+_Refer to the specific bot page or **/help** commands for more details._
 
