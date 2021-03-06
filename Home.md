@@ -1,4 +1,4 @@
-Modified sysbot that allows to Hunt IVs/Marks/Shinies for the Sword/Shield/DLC encounters. Thanks to the ALM team and Kaphotics for the [https://github.com/kwsch/SysBot.NET](base program).
+Modified sysbot that allows to Hunt IVs/Marks/Shinies for the Sword/Shield/DLC encounters. Thanks to the ALM team and Kaphotics for the [base program](https://github.com/kwsch/SysBot.NET).
 
 # Quick Guide
 It does not run on OFW Switch, [Atmosphére](https://github.com/Atmosphere-NX/Atmosphere/releases) is needed!
