@@ -11,7 +11,7 @@ Save the game.
 ## Bot set up
 First, download the Sysbot: https://github.com/Manu098vm/SysBot.NET/releases.
 
-Go in the Hub tab and selecet "Regis" under the Encouter Bots.
+Go in the Hub tab and select "Regis" under the Encouter Bots.
 
 Scroll to ConsoleLanguage and set it to your language.
 ![Settings1](https://i.imgur.com/Zt2fALJ.png)
