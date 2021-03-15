@@ -19,7 +19,7 @@ Download the latest release from here and extract it into the SD card: https://g
 Check the wiki page for the Pokémon you want to hunt for detailed instructions.
 
 ## Troubleshooting
-Check the [original wiki page](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting) for commont troubleshooting. If you steel need help, feel free to join [my Discord server](https://discord.gg/WFbcUd6U8d). As this project is not mainted by the original SysBot.NET devs, don't hassle them.
+Check the [original wiki page](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting) for common troubleshooting. If you still need help, feel free to join [my Discord server](https://discord.gg/WFbcUd6U8d). As this project is not mainted by the original SysBot.NET devs, don't hassle them.
 
 It is suggested to delete previous configurations files before using a new release.
 
