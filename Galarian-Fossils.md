@@ -3,7 +3,7 @@ Thanks to the main SysBot.NET devs and contributors for the revival routine.
 
 ## Save in the right location.
 
-Go to the game settings, set `Send to Boxes` to manual and set the `Text Speed` to fast.
+Go to the game settings, set `Send to Boxes` to Auto and set the `Text Speed` to fast.
 
 Check to have at least 1x of the fossils needed to revive the Pokémon you want to obtain.
 
