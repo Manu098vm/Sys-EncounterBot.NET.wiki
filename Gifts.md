@@ -2,7 +2,7 @@
 
 ## Save in the right location.
 
-Go to the game settings, set `Send to Boxes` to manual and set the `Text Speed` to fast.
+Go to the game settings, set the `Text Speed` to fast.
 
 Go ahead in front of the NPC/Pokémon you want.
 ![PG Location](https://i.imgur.com/qkMDIht.jpg)
