@@ -9,7 +9,7 @@ I am doing this project for personal use and, above all, as a learning tool. Mos
 It does not run on OFW Switch, [Atmosphére](https://github.com/Atmosphere-NX/Atmosphere/releases) is needed!
 Note that to run these bots your Switch must be connected to internet while running CFW.
 
-## Install sys-botbase
+## Install sys-botbase or usb-botbase
 Sys-botbase is required in order to communicate between PC and the console. 
 Download the latest release from here and extract it into the SD card: https://github.com/olliz0r/sys-botbase/releases
 
