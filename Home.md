@@ -1,4 +1,6 @@
- Modified sysbot client that allows to hunt most of the encounters in the Pokémon games for Nintendo Switch. Thanks to ALM team and Kaphotics for the [base program](https://github.com/kwsch/SysBot.NET).
+# Wiki Under Construction
+
+Modified sysbot client that allows to hunt most of the encounters in the Pokémon games for Nintendo Switch. Thanks to ALM team and Kaphotics for the [base program](https://github.com/kwsch/SysBot.NET).
 
 # Disclaimer
 I am doing this project for personal use and, above all, as a learning tool. Most of the bots are a proof of concept and they may work for me but not for you. If you run into any problems or have any suggestions, feel free to contact me, but please note that I may not be able to offer the support you are looking for. This is by no means a polished product and probably it won't be that for very long. 
