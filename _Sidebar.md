@@ -4,7 +4,7 @@
    * [Wild Birds](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Test Routine](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [TestOffsets](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
-   * [TestOffsets](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
+   * [Unfreeze](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
 - [LGPE Encounters](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Live Stats Checking](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Stationary](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
