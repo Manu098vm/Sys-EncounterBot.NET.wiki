@@ -15,6 +15,7 @@
    * [Live Stats Checking](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/SwSh-Live-Stats-Checking)
    * [Regis](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Regis)
    * [Regigigas](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Regigigas)
+   * [Dynamax Adventure](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Dynamax-Adventure)
    * [Sword of Justice & Spiritomb](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Sword-of-Justice,-Spiritomb)
    * [Keldeo](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Keldeo)
    * [Gifts](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Gifts)
