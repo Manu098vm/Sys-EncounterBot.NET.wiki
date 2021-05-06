@@ -13,8 +13,7 @@ First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-Encounter
 
 Go in the Hub tab and select `Regis` under `SWSH_Encounter`.
 
-Scroll to ConsoleLanguage and set it to your language.
-![Settings1](https://i.imgur.com/Zt2fALJ.png)
+Scroll to `ConsoleLanguage` under `FeatureToggle` and set it to your language.
 
 Scroll to `StopConditions` and set them according to what you're looking for.
 
