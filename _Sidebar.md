@@ -1,4 +1,4 @@
-- [HOME](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
+- [General Usage Guide](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
 - [LGPE Overworld-Scan](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Overworld Spawn](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Wild Birds](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
