@@ -4,27 +4,22 @@
 `It's up to the user decides whether this is enough in their eyes or not.`
 The Always Instant-KO cheat is taken from this [GBATemp thread](https://gbatemp.net/threads/pokemon-sword-shield-v1-3-1-cfw-emu-cheat-codes.579372/). Thanks to all the researchers involved.
 
-The Bot will automatically keep all the Shiny Pokémon encountered through Adventures, and it will stop only once it will find the Stop Conditions set by the user. The bot will also do an auto video-record for all the Shiny encounters.
-
 ## Game Set Up.
 
-The bot will always use the first ball in the bag to catch the mons. It's up to the user to provide himself a good amount of the wanted ball and to place them in the first position in the bag.
+The bot will always use the ball in the first slot that appears in the Dynamax Adventure catch scenario. It's up to the user provide himself a good amount of the wanted ball and to place them in the correct slot.
 
 Go ahead in front of the Lair Lady.
 ![PG Location](https://i.imgur.com/oSbjnlq.jpg)
 
-Save the game.
+## Bot Setup
+First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-EncounterBot.NET/releases.
 
-## Bot set up
-First, download the Sysbot: https://github.com/Manu098vm/SysBot.NET/releases.
+Go in the Hub tab and select `SWSH_DynaAdventure` to edit the bot settings. Click oneach settings for a detailed description.
 
-Go in the Hub tab, scroll to ConsoleLanguage and set it to your system language.
+Scroll to `ConsoleLanguage` under `FeatureToggle` and set it to your language.
 
-Scroll to StopConditions and set them according to the Lair Boss you want to hunt. (Example shown below)
-![settings](https://i.imgur.com/mqT5Isj.png)
+Scroll to `StopConditions` and set them according to what you're looking for.
 
 Please note that Lair Pokémons cannot have Marks nor they can be found Square Shiny.
 
-Go back to the Bots tab, add your IP and select DynamaxAdventure.
-
-Run it.
+Go back to the Bots tab, select `SWSH_DynamaxAdventure`, click `Add` then `Start All`.
