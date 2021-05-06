@@ -23,7 +23,7 @@ If you want, you can personalize the routine with some automatic movements. This
 An exemple is given here:
 ![overworld settings](https://i.imgur.com/oq1jTc1.png)
 
-In this example, the caracter will go North for 5 seconds and will revert to South for 5 seconds, making Pokémon despawn when they are out the range of view, and respawn when the character returns to the original location. Unwanted battles with wild encounters can potentially break the movement chain, resulting in the caractaer going to unwanted areas.
+In this example, the caracter will go North for 5 seconds and will revert to South for 5 seconds, making Pokémon despawn when they are out the range of view, and respawn when the character returns to the original location. Unwanted battles with wild encounters can potentially break the movement chain, resulting in the character going to unwanted areas.
 
 Scroll to `ConsoleLanguage` under `FeatureToggle` and set it to your language.
 
