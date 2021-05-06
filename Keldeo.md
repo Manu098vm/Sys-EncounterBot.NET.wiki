@@ -24,9 +24,9 @@ First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-Encounter
 Go in the Hub tab and select `Keldeo` under `SWSH_Encounter`.
 
 Scroll to `ConsoleLanguage` under `FeatureToggle` and set it to your language.
-Please note that Keldeo is Shiny Locked, but it can be hunted for IVs, Nature and Marks.
 
 Scroll to `StopConditions` and set them according to what you're looking for.
+Please note that Keldeo is Shiny Locked, but it can be hunted for IVs, Nature and Marks.
 
 Go back to the Bots tab, select `SWSH_EncounterBot`, click `Add` then `Start All`.
 
