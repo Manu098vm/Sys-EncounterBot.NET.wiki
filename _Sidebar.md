@@ -1,7 +1,7 @@
 - [General Guide](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Install usb-botbase](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Install-usb-botbase)
    * [Install sys-botbase](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Install-sys-botbase)
-- [Let's Go Bots](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
+- [LGPE Bots](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Overworld Spawn](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Wild Birds](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Live Stats Checking](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/LGPE-Live-Stats-Checking)
