@@ -6,16 +6,10 @@ Every time a Raid, a Wild Encounter or a Legendary encounter starts, the bot wil
 This way you don't need to catch the Pokémon every time to check its info.
 
 ## Bot set up
-First, download the Sysbot: https://github.com/Manu098vm/SysBot.NET/releases.
+First, download the Sys-EncounterBot: https://github.com/Manu098vm/SysBot.NET/releases.
 
-Go in the Hub tab, go to the LiveStats Settings and set wheter the Pokémon you're looking for is a legendary.
-(This setting is only needed to dump the Pokémon file in a specific folder)
-
-Scroll to ConsoleLanguage and set it to your language.
-![Settings1](https://i.imgur.com/t7hnfT2.png)
+Go in the Hub tab and select LiveStatsChecking under SWSH_Encounter.
 
 Scroll to StopConditions and set them according to what you're looking for.
 
-Go back to the Bots tab, add your IP and select LiveStatsChecking.
-
-Run it.
+Go back to the Bots tab, select SWSH_EncounterBot, click Add then Start All.
