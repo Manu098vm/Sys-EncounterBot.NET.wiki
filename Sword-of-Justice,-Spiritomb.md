@@ -32,4 +32,4 @@ Go back to the Bots tab, select `SWSH_EncounterBot`, click `Add` then `Start All
 
 ## Overworld Scan
 
-Alternatively to the previous setup, you can also use the [OverworldScan Bot]() to read the overworld data for the encounter. 
+Alternatively to the previous setup, you can also use the [OverworldScan Bot](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Overworld-Spawn-&-Fishing-Areas) to read the overworld data for the encounters. 
