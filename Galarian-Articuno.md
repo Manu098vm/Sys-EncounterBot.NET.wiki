@@ -11,6 +11,9 @@ Save your game. You should be like this.
 
 Once the result is found, you should go straight ahead to the plateau ahead of the clib. Articuno will be there. **Don't fly in another location, or the encounter will be rerolled.** If you fail to encounter it or you fail to catch it, you can restart your game, the encounter will remain the same.
 
+You should find Articuno in this location:
+![articuno location](https://i.imgur.com/cGKYxKO.jpg)
+
 ## Bot Setup
 First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-EncounterBot.NET/releases.
 
