@@ -1,6 +1,6 @@
 # Quick Guide for Keldeo Hunting
 
-## Save in the right location.
+## Game Setup
 
 First, find his island and cook the Curry with Virizion, Cobalion and Terrakion in your team.
 
@@ -18,20 +18,24 @@ As for example, you can position your PG in that location:
 
 Save the game while you're on the bike.
 
-## Bot set up
-First, download the Sysbot: https://github.com/Manu098vm/SysBot.NET/releases.
+## Bot Setup
+First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-EncounterBot.NET/releases.
 
-Go in the Hub tab and selecet "Keldeo" under the Encouter Bots.
+Go in the Hub tab and select `Keldeo` under `SWSH_Encounter`.
 
 Scroll to ConsoleLanguage and set it to your language.
 
 ![settings](https://i.imgur.com/kI8v53n.png)
 
-Scroll to Stop Conditions and set them according to what you're looking for.
+Scroll to `ConsoleLanguage` under `FeatureToggle` and set it to your language.
 Please note that Keldeo is Shiny Locked, but it can be hunted for IVs, Nature and Marks.
 
-Go back to the Bots tab, add your IP and select EncounterBot.
+Scroll to `StopConditions` and set them according to what you're looking for.
 
-Run it.
+Go back to the Bots tab, select `SWSH_EncounterBot`, click `Add` then `Start All`.
 
 If you'll find always the same Keldeo (same IVs, Nature etc), force it to despawn by flying in another place.
+
+## Overworld Scan
+
+Alternatively to the previous setup, you can also use the [OverworldScan Bot]() to read the overworld data for the encounter. 
