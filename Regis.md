@@ -1,6 +1,6 @@
 # Quick Guide for Regi Hunting
 
-## Save in the right location.
+## Game Setup
 You can choose any Regi besides Regigigas.
 
 Solve the puzzle, and go ahead in front of the Regi statue.
@@ -8,7 +8,7 @@ Solve the puzzle, and go ahead in front of the Regi statue.
 
 Save the game.
 
-## Bot set up
+## Bot Setup
 First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-EncounterBot.NET/releases.
 
 Go in the Hub tab and select `Regis` under `SWSH_Encounter`.
