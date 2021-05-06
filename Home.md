@@ -15,7 +15,7 @@ Set as follows the Sys-EncounterBot "Bots" tab:
 
 RED: Your Nintendo Switch IP address (only if using sys-botbase).
 
-BLUE: Port used to communicate to the switch. Refer to the sys-botbase or usb-botbase installation page to check which is the right port for you.
+BLUE: Port used to communicate to the switch. Refer to the [sys-botbase](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Install-sys-botbase) or [usb-botbase](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Install-usb-botbase) installation page to check which is the right port for you.
 
 GREEN: Select WiFi if using sys-botbase, USB if using usb-botbase.
 
