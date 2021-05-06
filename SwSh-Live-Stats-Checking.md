@@ -6,10 +6,10 @@ Every time a Raid, a Wild Encounter or a Legendary encounter starts, the bot wil
 This way you don't need to catch the Pokémon every time to check its info.
 
 ## Bot set up
-First, download the Sys-EncounterBot: https://github.com/Manu098vm/SysBot.NET/releases.
+First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-EncounterBot.NET/releases.
 
-Go in the Hub tab and select LiveStatsChecking under SWSH_Encounter.
+Go in the Hub tab and select `LiveStatsChecking` under `SWSH_Encounter`.
 
-Scroll to StopConditions and set them according to what you're looking for.
+Scroll to `StopConditions` and set them according to what you're looking for.
 
-Go back to the Bots tab, select SWSH_EncounterBot, click Add then Start All.
+Go back to the Bots tab, select `SWSH_EncounterBot`, click `Add` then `Start All`.
