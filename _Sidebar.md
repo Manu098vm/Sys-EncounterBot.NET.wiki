@@ -6,7 +6,6 @@
    * [Wild Birds](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Live Stats Checking](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/LGPE-Live-Stats-Checking)
    * [Stationary, Gifts & Trades](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/LGPE-Stationary,-Trades-&-Gifts)
-   * [Tests](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Unfreeze](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
 - [SWSH Overworld-Scan](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Sword-Shield-Overoworld-Scan)
    * [Overworld Spawn & Fishing Spots](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Overworld-Spawn-&-Fishing-Areas)
