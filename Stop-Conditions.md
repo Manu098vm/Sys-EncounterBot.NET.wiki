@@ -1,3 +1,5 @@
+This Wiki page is a mirror of the official SysBot one.
+
 These settings need be configured for Bots to tell the bot when it has found its target. It is your responsibility to ensure that these settings make sense for what you are hunting. **These conditions are not checked by the LGPE OverworldScan Bot.**
 
 * **StopOnSpecies**: Stop only on Pokémon of a particular species. If set to "None", it will not check species at all.
