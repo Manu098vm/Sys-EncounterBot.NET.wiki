@@ -2,7 +2,7 @@
    * [Install usb-botbase](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Install-usb-botbase)
    * [Install sys-botbase](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Install-sys-botbase)
 - [LGPE Bots](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
-   * [Overworld Spawn](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
+   * [Overworld Spawn](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/LGPE-Overworld-Spawn)
    * [Wild Birds](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Live Stats Checking](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/LGPE-Live-Stats-Checking)
    * [Stationary, Gifts & Trades](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/LGPE-Stationary,-Trades-&-Gifts)
