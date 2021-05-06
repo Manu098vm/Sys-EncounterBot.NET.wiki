@@ -16,7 +16,7 @@
    * [Overworld Spawn](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Galarian Moltres & IoA Wailord](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Galarian-Moltres-%26-IoA-Wailord)
    * [Galarian Articuno](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Galarian-Moltres-%26-IoA-Wailord)
-   * [Galarian Zapdos](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Galarian-Moltres-%26-IoA-Wailord)
+   * [Galarian Zapdos](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Galarian-Zapdos)
 - [SWSH Encounters](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Sword-Shield-Encounters)
    * [Live Stats Checking](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/SwSh-Live-Stats-Checking)
    * [Regis](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Regis)
