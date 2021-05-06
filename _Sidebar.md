@@ -15,7 +15,7 @@
 - [SWSH Overworld-Scan](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Overworld Spawn](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Galarian Birds & IoA Wailord](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
-- [SWSH Encounters](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
+- [SWSH Encounters](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Sword-Shield-Encounters)
    * [Live Stats Checking](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/SwSh-Live-Stats-Checking)
    * [Regis](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Regis)
    * [Regigigas](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Regigigas)
