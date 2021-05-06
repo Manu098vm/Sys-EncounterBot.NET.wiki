@@ -1,6 +1,6 @@
 # Quick Guide for Terrakion, Cobalion, Virizion and Spiritomb Hunting
 
-## Save in the right location.
+## Game Setup
 You can choose any Pokémon from the above. 
 
 First, find him. Take note of his location.
@@ -17,19 +17,19 @@ Take two further steps forward, in order to position yourself exactly where the 
 
 Enter the X menu and Save your game.
 
-Exit the X Menu and start the Sysbot.
+Exit the X Menu and start the EncounterBot.
 
-## Bot set up
-First, download the Sysbot: https://github.com/Manu098vm/SysBot.NET/releases.
+## Bot Setup
+First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-EncounterBot.NET/releases.
 
-Go in the Hub tab and selecet "SwordJustice" or "Spiritomb" under the Encouter Bots.
+Go in the Hub tab and selecet `SwordsJustice` or `Spiritomb` under `SWSH_Encounter`.
 
-Scroll to ConsoleLanguage and set it to your language.
+Scroll to `ConsoleLanguage` under `FeatureToggle` and set it to your language.
 
-![settings2](https://i.imgur.com/uEHOZJt.png)
+Scroll to `StopConditions` and set them according to what you're looking for.
 
-Scroll to Stop Conditions and set them according to what you're looking for.
+Go back to the Bots tab, select `SWSH_EncounterBot`, click `Add` then `Start All`.
 
-Go back to the Bots tab, add your IP and select EncounterBot.
+## Overworld Scan
 
-Run it.
+Alternatively to the previous setup, you can also use the [OverworldScan Bot]() to read the overworld data for the encounter. 
