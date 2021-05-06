@@ -8,7 +8,7 @@
    * [TestOffsets](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Unfreeze](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
 - [LGPE Encounters](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
-   * [Live Stats Checking](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
+   * [Live Stats Checking](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/LGPE-Live-Stats-Checking)
    * [Stationary](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Gifts](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Trades](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
