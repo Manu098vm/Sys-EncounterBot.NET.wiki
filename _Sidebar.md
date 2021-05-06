@@ -26,7 +26,7 @@
    * [Fossils](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Galarian-Fossils)
    * [Eternatus, Dogs and Calyrex](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Breeding,-Wild,-Legendary-Dogs,-Eternatus-and-Calyrex)
    * [Vertical & Horizontal Line](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Breeding,-Wild,-Legendary-Dogs,-Eternatus-and-Calyrex)
-   * [Eggs](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
+   * [Eggs](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Breeding,-Wild,-Legendary-Dogs,-Eternatus-and-Calyrex)
 - [Other Settings](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Screen Detection](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki)
    * [Discord Integration](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Discord-Integration)
