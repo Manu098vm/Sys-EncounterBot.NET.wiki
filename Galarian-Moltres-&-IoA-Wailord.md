@@ -1,4 +1,4 @@
-# Quick Guide for Galarian Birds Hunting
+# Quick Guide for Galarian Moltres & IoA Wailord Hunting
 
 ## Game Setup
 
