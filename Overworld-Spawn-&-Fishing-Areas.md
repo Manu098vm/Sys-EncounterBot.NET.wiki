@@ -7,7 +7,7 @@ For fishing encounters, save in front of a fishing spot.
 
 If a wild encounter starts while the routine is running, the bot will automatically escape from the battle.
 
-Once the result is found **don't fly in another location, or the encounter will be rerolled.** Go straight ahead to the spawned Pokémon. If you fail the encounter, you can restart your game, the encounter will remain the same.
+Once the result is found **don't fly in another location, or the encounter will be rerolled.** Save the game and go straight ahead to the spawned Pokémon. If you fail the encounter, you can restart your game, the encounter will remain the same.
 
 ## Bot Setup
 First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-EncounterBot.NET/releases.
