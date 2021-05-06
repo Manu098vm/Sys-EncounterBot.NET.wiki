@@ -2,6 +2,7 @@
 
 ## Game Setup
 Save the game in any location in which there are Wild Spawns of the Pokémon you want to hunt and start the bot.
+![lgpe location](https://i.imgur.com/gNdRomI.jpg)
 
 If a wild encounter starts while the routine is running, the bot will automatically escape from the battle.
 
