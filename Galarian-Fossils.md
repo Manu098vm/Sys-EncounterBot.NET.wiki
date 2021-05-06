@@ -12,6 +12,8 @@ Go ahead in front of the scientist who will revive your fossils.
 
 Save the game.
 
+The bot will revive the wanted Pokémon until you have enough fossil items. Once the fossils are over, the game will be rebooted to restart the routine.
+
 ## Bot Setup
 First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-EncounterBot.NET/releases.
 
