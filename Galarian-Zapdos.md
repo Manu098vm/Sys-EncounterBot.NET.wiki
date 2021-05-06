@@ -12,6 +12,8 @@ Save your game.
 Save your game. You should be like this.
 ![WA Location](https://i.imgur.com/YGay7Z5.jpeg)
 
+Once the result is found, you should go and search for Zapdos in the Wild Area zone around Lake Axewell. **Don't fly in another location, or the encounter will be rerolled.** If you fail the encounter, you can restart your game, the encounter will remain the same.
+
 ## Bot Setup
 First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-EncounterBot.NET/releases.
 
