@@ -4,7 +4,7 @@
 Go in front of the Pokémon you want to hunt and save the game.
 ![PG Location](https://i.imgur.com/OVEncKO.jpg)
 
-be sure to be in the overworld without any dialogue or menu opened before starting the bot.
+Be sure to be in the overworld without any dialogue or menu opened before starting the bot.
 
 ## Bot Setup
 First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-EncounterBot.NET/releases.
