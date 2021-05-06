@@ -1,4 +1,4 @@
-# Quick Guide for Galarian Moltres & IoA Wailord Hunting
+# Quick Guide for Galarian Articuno Hunting
 
 ## Game Setup
 
