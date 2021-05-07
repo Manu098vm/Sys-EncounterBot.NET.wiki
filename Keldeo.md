@@ -34,4 +34,4 @@ If you'll find always the same Keldeo (same IVs, Nature etc), force it to despaw
 
 ## Overworld Scan
 
-Alternatively to the previous setup, you can also use the [OverworldScan Bot]() to read the overworld data for the encounter. 
+Alternatively to the previous setup, you can also use the [OverworldScan Bot](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Overworld-Spawn-&-Fishing-Areas) to read the overworld data for the encounter. 
