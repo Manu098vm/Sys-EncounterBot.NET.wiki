@@ -12,6 +12,4 @@ Go in the Hub tab and select `LiveStatsChecking` under `SWSH_Encounter`.
 
 Scroll to `ConsoleLanguage` under `FeatureToggle` and set it to your language.
 
-Scroll to `StopConditions` and set them according to what you're looking for.
-
 Go back to the Bots tab, select `SWSH_EncounterBot`, click `Add` then `Start All`.
