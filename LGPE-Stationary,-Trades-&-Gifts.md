@@ -1,4 +1,4 @@
-# Quick Guide for Regi Hunting
+# Quick Guide for Stationary, Gift, Trades Hunting
 
 ## Game Setup
 Go in front of the Pokémon you want to hunt and save the game.
