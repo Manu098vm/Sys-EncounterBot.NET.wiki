@@ -16,6 +16,8 @@ First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-Encounter
 
 Go in the Hub tab and select `SWSH_DynaAdventure` to edit the bot settings. Click one ach settings for a detailed description.
 
+If you desire to, you can edit the Lair Boss on the first path by setting the boss you want to hunt in the `EditLairPath` box.
+
 Scroll to `ConsoleLanguage` under `FeatureToggle` and set it to your language.
 
 Scroll to `StopConditions` and set them according to what you're looking for.
