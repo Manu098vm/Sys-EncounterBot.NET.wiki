@@ -14,7 +14,7 @@ Go ahead in front of the Lair Lady.
 ## Bot Setup
 First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-EncounterBot.NET/releases.
 
-Go in the Hub tab and select `SWSH_DynaAdventure` to edit the bot settings. Click oneach settings for a detailed description.
+Go in the Hub tab and select `SWSH_DynaAdventure` to edit the bot settings. Click one ach settings for a detailed description.
 
 Scroll to `ConsoleLanguage` under `FeatureToggle` and set it to your language.
 
