@@ -15,7 +15,7 @@ First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-Encounter
 
 Go in the Hub tab and select `OverworldSpawn` under `LGPE_OverworldScan`. 
 If you're looking specifically for (all) the three wild Legendary Birds, set `WildBirds` instead of `OverworldSpawn`.
-The `WildBirds` method will loop until one of three birds will appear.
+The `WildBirds` method will loop until one of the three birds will appear.
 
 Standard `StopConditions` settings cannot be checked for LGPE Overworld scans. Set the `StopOnSpecies` value to make the bot stop at the wanted species. If you're hunting specifically for shinies, set `OnlyShiny` to true.
 
