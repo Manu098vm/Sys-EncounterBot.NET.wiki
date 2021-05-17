@@ -6,7 +6,7 @@ Save the game in any location in which there are Wild Spawns of the Pokémon you
 
 If a wild encounter starts while the routine is running, the bot will automatically escape from the battle.
 
-Once the result is found go straight ahead to the spawned Pokémon. Closing the game will make the Pokémon to despawn. It suggested to use Golden Razz Berry and/or Master Balls.
+Once the result is found go straight ahead to the spawned Pokémon. Closing the game will make the Pokémon to despawn. It is suggested to use Golden Razz Berry and/or Master Balls.
 
 If the Spawn happens far away from the player, it is possible that the Pokémon will despawn before the player can reach it. It can happens, so be patient.
 
