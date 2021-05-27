@@ -21,7 +21,7 @@ Standard `StopConditions` settings cannot be checked for LGPE Overworld scans. S
 
 If you wish to, you can set a `ChainSpecies` and `ChainCount` value to increase the spawn quality and the likelihood of a shiny appearance.
 
-It is possible to personalize the routine with some automatic movements. Unexpected behaviour can occur if a shiny is detected while changing area. Unwanted battles with wild encounters can potentially break the movement chain, resulting in the character going to unwanted areas. It is recommended to avoid automatic movements except for specific cases.
+It is possible to personalize the routine with some automatic movements. Unexpected behaviour can occur if a pokemon is detected while changing area. Unwanted battles with wild encounters can potentially break the movement chain, resulting in the character going to unwanted areas. It is recommended to avoid automatic movements except for specific cases.
 
 Go back to the Bots tab, select `LGPE_OverworldScan`, click `Add` then `Start All`.
 
