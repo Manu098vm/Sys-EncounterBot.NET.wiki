@@ -2,7 +2,7 @@
 I am doing this project for personal use and, above all, as a learning tool. Some bots are a proof of concept and they may work for me but not for you. If you run into any problems or have any suggestions, feel free to contact me, but please note that I may not be able to offer the support you are looking for. This is by no means a polished product.
 
 # Quick Guide
-1. You need a CFW'ed Switch, [Atmosphére](https://github.com/Atmosphere-NX/Atmosphere/releases) is needed!
+1. You need a CFW'ed Switch, [Atmosphére](https://github.com/Atmosphere-NX/Atmosphere/releases) is needed! N.B: I do not support EmuNand. If you're an EmuNand user please be aware that bots may or may not work properly. Please use SysNand CFW with a clean game, clean updates and clean DLCs.
 1. Install the required sys-modules. If you want to control the Switch over the local network, [install sys-botbase](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Install-sys-botbase), otherwise you can [install usb-botbase](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Install-usb-botbase) and use a USB-C cable to connect your console to your computer. For general usage, USB-Botbase is arguibly faster and more reliable than sys-botbase. Please note that you can't have both the sysmodules at the same time.
 1. Disable any CFW-based RAM read/writing processes and cheats that can shift your RAM. Examples: EdiZon, LayeredFS mods, CaptureSight, Tesla.
 1. Dock your joycons and disable all extra controllers.
