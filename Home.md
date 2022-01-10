@@ -32,4 +32,4 @@ It is suggested to delete previous configurations files (config.json) before usi
 ## Extra
 If you already caught the Pokémon you're interested in and now you want to rehunt it, you can reset the flags.
 If you have LGPE or BDSP, open PKHeX, load your save file and click on SAV -> Event Flags.
-If you have Sword or Shield, please read the following (article)[read this page: https://projectpokemon.org/home/forums/topic/58060-enablingdisabling-event-flags-in-sword-shield/].
+If you have Sword or Shield, please read the following [article](https://projectpokemon.org/home/forums/topic/58060-enablingdisabling-event-flags-in-sword-shield/).
