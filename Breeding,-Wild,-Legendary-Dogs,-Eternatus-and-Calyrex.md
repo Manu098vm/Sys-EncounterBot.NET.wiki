@@ -16,7 +16,7 @@ This page will redirect you to the official SysBot.NET wiki as the following bot
 ## Bot Setup
 First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-EncounterBot.NET/releases.
 
-Go in the Hub tab and select either `Eggs`, `Dogs_or_Calyrex` or `Eternatus` under `SWSH_Encounter`. 
+Go in the Hub tab and select either `Eggs`, `Dogs_or_Calyrex`,`Eternatus`, `VerticalLine` or `HorizontalLine` under `SWSH_Encounter`. 
 
 Scroll to `ConsoleLanguage` under `FeatureToggle` and set it to your language.
 
