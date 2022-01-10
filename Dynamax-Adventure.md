@@ -24,4 +24,4 @@ Scroll to `StopConditions` and set them according to what you're looking for.
 
 Please note that Lair Pokémons cannot have Marks nor they can be found Square Shiny.
 
-Go back to the Bots tab, select `SWSH_DynamaxAdventure`, click `Add` then `Start All`.
+Go back to the Bots tab, select `SWSH_EncounterBot`, click `Add` then `Start All`.
