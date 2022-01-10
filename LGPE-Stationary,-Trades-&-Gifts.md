@@ -12,6 +12,7 @@ If you're hunting for stationaries, be sure to have a strong pokemon in the firs
 First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-EncounterBot.NET/releases.
 
 Go in the Hub tab and select either `Stationary`, `Gifts` or `Trades` under `LGPE_Encounter` depending on what you want to hunt.
+You can make the game to spawn only Pokémon with specified Natures, by forcing the fortune teller activation in the `SetFortuneTeller` option.
 
 Scroll to `StopConditions` and set them according to what you're looking for. Marks settings are ignored for LGPE Encounters.
 
