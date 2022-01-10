@@ -6,6 +6,8 @@ This page will redirect you to the official SysBot.NET wiki as the following bot
 
 [Egg Finder Guide](https://github.com/kwsch/SysBot.NET/wiki/Egg-Finder)
 
+[Vertical & Horizontal Line](https://github.com/kwsch/SysBot.NET/wiki/Line)
+
 [Legendary Dogs & Calyrex](https://github.com/kwsch/SysBot.NET/wiki/Legendary-Dogs-&-Calyrex)
 
 [Eternatus](https://github.com/kwsch/SysBot.NET/wiki/Reset#eternatus)
