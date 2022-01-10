@@ -14,8 +14,9 @@ Go ahead in front of the Lair Lady.
 ## Bot Setup
 First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-EncounterBot.NET/releases.
 
-Go in the Hub tab and select `SWSH_DynaAdventure` to edit the bot settings. Click one ach settings for a detailed description.
+Go in the Hub tab and select `MaxLair` under `SWSH_Encounter`. 
 
+Click in the `MaxLairSettings` and set each settings as you wish to.
 If you desire to, you can edit the Lair Boss on the first path by setting the boss you want to hunt in the `EditLairPath` box.
 
 Scroll to `ConsoleLanguage` under `FeatureToggle` and set it to your language.
