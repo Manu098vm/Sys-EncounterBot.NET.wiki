@@ -17,10 +17,13 @@ The bot will revive the wanted Pokémon until you have enough fossil items. Once
 ## Bot Setup
 First, download the Sys-EncounterBot: https://github.com/Manu098vm/Sys-EncounterBot.NET/releases.
 
-Go in the Hub tab and select the Fossil you want to revive under `SWSH_Fossil`.
+Go in the Hub tab and select `Fossils` under `SWSH_Encounter`. 
+
+Click in the `FossilSettings` and set each settings as you desire to.
+If you have limited free box spaces, set the maximum amount of revivals you can menage to receive.
 
 Scroll to `ConsoleLanguage` under `FeatureToggle` and set it to your language.
 
 Scroll to `StopConditions` and set them according to what you're looking for.
 
-Go back to the Bots tab, select `SWSH_FossilBot`, click `Add` then `Start All`.
+Go back to the Bots tab, select `SWSH_EncounterBot`, click `Add` then `Start All`.
