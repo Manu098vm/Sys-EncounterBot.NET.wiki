@@ -13,7 +13,7 @@ The first one allows you to calculate delays for the encounters you want to RNG,
 
 If you want more automated stuff, you have few options: ExternalCalc and AutoCalc routines.
 
-AutoCalc will automatically calculate the advances needed for the encounter you set in the Stop Conditions, it will advance frames and it will try to hit the target without any needs of human inputs. Keep in mind that the delays might vary due to blinks, and in some noisy areas most of advanes are skipped by the game. Due to these facts, the bot might fail to hit the target. In these cases, the routine will automatically restart the game searching for a new target.
+AutoCalc will automatically calculate the advances needed for the encounter you set in the Stop Conditions, it will advance frames and it will try to hit the target without any needs of human inputs. Keep in mind that the delays might vary due to blinks, and in some noisy areas most of advances are skipped by the game. Due to these facts, the bot might fail to hit the target. In these cases, the routine will automatically restart the game searching for a new target.
 ExternalCalc must be used in combo with [PokéFinder](https://github.com/Admiral-Fish/PokeFinder/releases) or [Chatot](https://chatot.pokemonrng.com/#/bdsp). Given a target, it will automatically try advance frames and hit it like the previous routine.
 
 Egg RNG is not compatible with AutoCalc mode.
