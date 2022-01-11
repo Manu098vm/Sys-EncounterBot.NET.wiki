@@ -20,7 +20,7 @@ Egg RNG is not compatible with AutoCalc mode.
 
 More info about RNG bots here:
 
-1. [Generator]()
-1. [LogAdvances]()
-1. [DelayCalc]()
-1. [AutoRNG: AutoCalc and ExternalCalc]()
+1. [Generator](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/Generator)
+1. [LogAdvances](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/logadvances)
+1. [DelayCalc](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/DelayCalc)
+1. [AutoRNG: AutoCalc and ExternalCalc](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/AutoRNG)
