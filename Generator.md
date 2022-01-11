@@ -5,7 +5,7 @@ Seriously, if you're not lazy as I am, just use PokeFinder.
 ## Game Setup
 If you want to calculate proper encounter slots for wild encounters, stand in the route your target will be.
 
-For any other calculation, just encure that your console is up and running the game.
+For any other calculation, just ensure that your console is up and running the game.
 
 ## Bot Setup
 Download or compile the latest Sys-EncounterBot.
