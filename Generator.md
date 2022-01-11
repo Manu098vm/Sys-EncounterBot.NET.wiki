@@ -19,14 +19,17 @@ Otherwise, if you just wanna check which Pokémon the next few frames will gener
 Scroll down and set `RNGType`, `CheckMode`, `WildMode` and `Event` according to your target.
 
 The settings should be self-explainatory, but here's some examples.
-If you want to RNG a Pokémon from a Grass, or a Grotto encounter use the settings as follows.
 
-![img1](https://imgur.com/a/FrHN2NN)
+1. If you want to RNG a Pokémon from a Grass, or a Grotto encounter use the settings as follows.
 
+![img1](https://i.imgur.com/EbAIFMr.png)
 
-Go back to the Bots tab, select `LGPE_OverworldScan`, click `Add` then `Start All`.
+2. If you want to RNG a Pokémon from a Honey Tree, use the settings as follows.
 
-## Unfreeze
-The Shiny Check routine works locally in your switch (thanks Zaksabeast!), if `OnlyShiny` is set to true. If the EncounterBot executable will crash, or if it will be closed unexpectedly, the routine will still run in the console background. This means that if a shiny is found, the game will freeze. 
-If this happens, select `TestRoutine` under `LGPE_OverworldScan` and select `Unfreeze` under `TestRoutine`. Go back to the Bots tab, select `LGPE_OverworldScan`, click `Add` then `Start All`. The game will unfreeze and you can catch the shiny appeared, if you wish to.
-Rebooting the game will also work to remove the ShinyCheck routine, but you will lose the shiny this way.
+![img2](https://i.imgur.com/P87Avll.png)
+
+3. If you want to RNG an in-game Legendary or Mythical Pokémon, use the settings as follows.
+
+![img3](https://i.imgur.com/jKUUXIw.png)
+
+Go back to the Bots tab, select `BDSP_RNG`, click `Add` then `Start All`.
