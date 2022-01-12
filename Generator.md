@@ -51,4 +51,4 @@ Scroll down to `Stop Conditions` and set them according to your target.
 
 Go back to the Bots tab, select `BDSP_RNG`, click `Add` then `Start All`.
 
-N.B: If you used CaptureSight, sysbot-base will be unable to attach to the game process.
+**N.B: If you used CaptureSight, sysbot-base will be unable to attach to the game process.**
