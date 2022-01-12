@@ -22,7 +22,7 @@ The `Target` setting is only used in the ExternalCalc mode. Once you'll start th
 If you're seeking for high targets, it could be useful to set a `ScrollDexUntil` value. If that value is above 0, the Bot will automatically use Pokédex scrolling to advance frames faster.
 
 Set the `Actions` field with all the buttons needed to activate your encounter. Stationaries most of times requires an "A, A" button sequence. You can also personalize the sequence to click the buttons required to open your team and use Sweet Scent, or to open the bag and use the Honey.
-You might also want to set a different `ActionTimings", that's the amount of milliseconds waited between each action.
+You might also want to set a different `ActionTimings`, that's the amount of milliseconds waited between each action.
 The bot always tries to press the latest button at the right timing to hit your target, but this could be failed if the bot does not have enough time to do all the actions before the arrival of the target frame. Please set the `ScrollDexUntil` value accordingly to give enough time to the bot to do all the actions.
 
 Scroll down and set `RNGType`, `CheckMode`, `WildMode` and `Event` according to your target.
