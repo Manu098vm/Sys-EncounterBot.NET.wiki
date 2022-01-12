@@ -45,6 +45,8 @@ The settings should be self-explainatory, but here's some examples.
 ![img6](https://i.imgur.com/AxUFqjG.png)
 
 
+
+
 Scroll down to `Stop Conditions` and set them according to your target.
 
 Go back to the Bots tab, select `BDSP_RNG`, click `Add` then `Start All`.
