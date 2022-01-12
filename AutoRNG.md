@@ -4,7 +4,7 @@ AutoCalc will automatically calculate the advances needed for the set StopCondit
 
 ## Game Setup
 Stand in any overworld spot without any menu opened, as near as possible at the start of the encounter you want to trigger.
-If you prefer to, you can pause the game by pressing Home and waiting in the Home menu. Once you start the bot, resume the game to continue the routine.
+If using `ExternalCalc` mode, pause the game by pressing Home and waiting in the Home menu. Once you start the bot, resume the game to continue the routine. This can also be done with `AutoCalc` mode as well.
 
 ## Bot Setup
 Download or compile the latest Sys-EncounterBot.
@@ -57,12 +57,13 @@ The settings should be self-explainatory, but here's some examples.
 
 ![img7](https://i.imgur.com/yPmpuHz.png)
 
-
+By Selecting `Egg` as `RNGType`, you'll also be shown the Steps needed to trigger the egg seed generation. There's a chance an Egg seed will be generated every 180 steps.
 
 Scroll down to `Stop Conditions` and set them accordingly to your target.
 
 Go back to the Bots tab, select `BDSP_RNG`, click `Add` then `Start All`.
 
-If you're using `ExternalCalc` mode, you'll be showed the current states (S0, S1, S2, S3). You can use them in [PokéFinder](https://github.com/Admiral-Fish/PokeFinder/releases) or [Chatot](https://chatot.pokemonrng.com/#/bdsp). PokéFinder only uses two states instead of four. You can unify S1 and S2 to obtain the first state asked by PokéFinder, while by unifying S2 and S3 you'll obtain the second state. More info about that [here]((https://github.com/zaksabeast/PokemonRNGGuides/tree/rough-drafts/guides/Brilland%20Diamond%20annd%20Shining%20Pearl).
+If you're using `ExternalCalc` mode, you'll be shown the current states (S0, S1, S2, S3) and the routine will pause itself. You can use the states in [PokéFinder](https://github.com/Admiral-Fish/PokeFinder/releases) or [Chatot](https://chatot.pokemonrng.com/#/bdsp). PokéFinder only uses two states instead of four. You can unify S1 and S2 to obtain the first state asked by PokéFinder, while by unifying S2 and S3 you'll obtain the second state. More info about that [here]((https://github.com/zaksabeast/PokemonRNGGuides/tree/rough-drafts/guides/Brilland%20Diamond%20annd%20Shining%20Pearl).
+Once you got your target, set the value in `Hub`->`BDSP_RNG`->`AutoRNGSettings`->`Target` and press the Enter key, the routine will be then automatically resumed.
 
 **N.B: If you used CaptureSight, sysbot-base will be unable to attach to the game process.**
