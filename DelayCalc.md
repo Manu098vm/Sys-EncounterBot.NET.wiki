@@ -39,7 +39,7 @@ The settings should be self-explainatory, but here's some examples.
 
 6. If you want to RNG a Birthday Happiny Egg from Mystery Gift that will be sent to boxes, use the settings as follows.
 
-![img6](https://i.imgur.com/AxUFqjG.png)
+![img6](https://i.imgur.com/2KJNsGs.png)
 
 
 
