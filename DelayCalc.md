@@ -1,4 +1,4 @@
-This routine is useful to calculate delays for any kind of encounter. Since the delays might vary due to blinks and noisy routes, it is highly suggested to repeat this routine at least 2-3 times, to check the variation, if any. Once you have your delay, you can use it for the [AutoRNG](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/AutoRNG) routine. If you found different delays for the same encounter, a good strategy would be to use the delay you got more commonly.
+This routine is useful to calculate delays for any kind of encounter. Since the delays might vary due to blinks and noisy routes, it is highly suggested to repeat this routine at least 2-3 times, to check the variation, if any. Once you have your delay, you can use it for the [AutoRNG](https://github.com/Manu098vm/Sys-EncounterBot.NET/wiki/AutoRNG) routine. If you find different delays for the same encounter, a good strategy would be to use the delay you got more commonly.
 
 ## Game Setup
 Wait in the last screen input before your encounter starts (or the roamer 3d model disappear). For example, last screen input for legendaries is after their cry.
