@@ -33,12 +33,15 @@ The settings should be self-explainatory, but here's some examples.
 ![img3](https://i.imgur.com/jKUUXIw.png)
 
 4. If you want to RNG a Roamer, use the settings as follows.
+
 ![img4](https://i.imgur.com/oXzT6qd.png)
 
 5. If you want to RNG a ManaphyEgg from MysteryGift that will be sent to the Slot 2 of your Team, use the settings as follows, use the settings as follows.
+
 ![img5](https://i.imgur.com/FQvipTT.png)
 
 6. If you want to RNG a Birthday Happiny Egg from Mystery Gift that will be sent to boxes, use the settings as follows.
+
 ![img6](https://i.imgur.com/AxUFqjG.png)
 
 
