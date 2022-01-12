@@ -3,6 +3,8 @@ This routine is useful to calculate delays for any kind of encounter. Since the 
 ## Game Setup
 Wait in the last screen input before your encounter starts (or before the roamer 3d model disappearing). For example, last screen input for legendaries is after their cry.
 
+**N.B: Do not calculate delay for a Mystery Gift, you would lose the chance to RNG for it. Mystery Gifts delay is always 0.**
+
 ## Bot Setup
 Download or compile the latest Sys-EncounterBot.
 
