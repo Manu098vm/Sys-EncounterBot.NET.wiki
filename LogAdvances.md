@@ -11,3 +11,5 @@ Download or compile the latest Sys-EncounterBot.
 Go in the Hub tab and select `LogAdvances` under `BDSP_RNG->Routine`.
 
 Go back to the Bots tab, select `BDSP_RNG`, click `Add` then `Start All`.
+
+**N.B: If you used CaptureSight, sysbot-base will be unable to attach to the game process.**
