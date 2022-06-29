@@ -1,4 +1,4 @@
-# Quick Guide for Stationary, Gifts, Trades Hunting
+# Quick Guide for Stationary, Trades, Gifts, Fossils and Go transfers
 
 ## Game Setup
 Go in front of the Pokémon you want to hunt and save the game.
