@@ -1,3 +1,3 @@
 1. Download [the official sys-botbase](https://github.com/olliz0r/sys-botbase/releases) and copy the ``atmosphere`` folder to the root of your SD card. Since Sys-EncounterBot 2.5, LGPE users do not need to download a different sys-botbase version anymore.
-1. Download [ldn-mitm](https://github.com/spacemeowx2/ldn_mitm/releases) and copy the contents to the root of your SD card.
+1. **(Only if you want to use bots for Sword and Shield)** - Download the Chris White's Fork of [ldn-mitm](https://cdn.discordapp.com/attachments/401845190605668352/1078137835179217009/sd.zip) and copy the contents to the root of your SD card.
 1. Reboot your Switch to CFW and go to the internet settings. Take a note of the IP Address of your Nintendo Switch, this should be added to the configuration when setting up a bot together with port 6000.
