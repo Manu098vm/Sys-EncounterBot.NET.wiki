@@ -1,4 +1,4 @@
-AutoRNG allows to automate the RNG process. This routine is not perfect, as it do not take account of advancement patterns/timelines that might be present in some scenarios. There are two variations of the routine: AutoCalc and ExternalCalc.
+AutoRNG allows to automate the RNG process. This routine is not perfect, as it do not take account of advancement patterns/timelines that might be present in some scenarios. There are two variants of the routine: AutoCalc and ExternalCalc.
 
 AutoCalc will automatically calculate the advances needed for the set StopConditions, the bot will advance frames and it will try to hit the target without any needs of human inputs. Since delays might vary due to blinks, and in noisy areas some advances are skipped by the game, the bot might fail to hit the target. In these cases, the routine will automatically restart the game searching for a new target. ExternalCalc must be used in combo with PokéFinder or Chatot. Given a target, it will automatically try advance frames and hit it as the previous routine.
 
